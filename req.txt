@@ -1,0 +1,7 @@
+numpy
+soundfile
+sounddevice
+pydub
+imageio-ffmpeg
+torch
+qwen-tts
